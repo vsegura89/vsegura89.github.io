@@ -1,0 +1,43 @@
+# Perfil para ofertas de Desarrollador Front-End (React / SolidJs).
+# Recupera el enfoque de la primera versión del CV, con el contenido actualizado de master.yaml.
+
+headline: Ingeniero de Software | Desarrollador Front-End
+
+summary: >-
+  Ingeniero de Software con más de 8 años de experiencia en desarrollo web y
+  soluciones tecnológicas. Enfocado en desarrollo front-end con ReactJs y
+  SolidJs, con conocimientos en back-end utilizando Python y en aplicaciones de
+  escritorio con C++/Qt.
+
+experience:
+  - id: datamart
+    bullets: [ui-mr, etl, refactor-mr]
+  - id: unifiedhealth
+    bullets: [mantenimiento, pruebas, servicio-facebook]
+  - id: citi
+    bullets: [ui-proteccion, ui-usb, system-tray, firma-digital]
+
+technologies:
+  - ReactJs
+  - SolidJs
+  - JavaScript
+  - HTML
+  - CSS
+  - MUI
+  - Ant Design
+  - Vite
+  - Python
+  - Django Rest Framework
+  - Flask
+  - SQLAlchemy
+  - C/C++
+  - Qt
+  - QtCreator
+  - ZeroMQ
+  - Git
+  - Jira
+  - PyCharm
+  - SCRUM
+
+# Con Aptitudes activada no cabe en una hoja A4 (sobran unos 32px).
+include_soft_skills: false

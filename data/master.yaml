@@ -1,0 +1,132 @@
+# Contenido completo del CV. Es la única fuente de datos.
+# Cada perfil (carpeta profiles/) elige qué partes se muestran y en qué orden.
+# Los logros tienen un `id`: los perfiles los referencian por ese id.
+
+person:
+  name: Vladimir Segura Fernández
+  country: España
+  phone: "+34 667 02 37 75"
+  email: vladimir.segura89@gmail.com
+  linkedin: www.linkedin.com/in/vladimir-segura
+
+experience:
+  - id: datamart
+    title: Desarrollador Web Front-End
+    company: Datamart
+    sector: Fintech
+    start: "2023"
+    end: Presente
+    bullets:
+      - id: etl
+        text: >-
+          Implementé módulos en Python para la extracción y transformación
+          de los datos de entrada (ETL) de Motores de Evaluación de Riesgos (MR).
+      - id: ui-mr
+        text: >-
+          Desarrollé interfaces web para la visualización de los resultados generados por los MR.
+      - id: refactor-mr
+        text: >-
+          Unifiqué las interfaces web de los MR heredados (entre 7 y 8 motores),
+          desarrolladas con React, Preact y plantillas Jinja2 con JavaScript,
+          en una única solución: una plantilla Jinja2 con SolidJs integrado.
+          Reduje aproximadamente un 20% el tiempo de desarrollo, tanto de
+          nuevas funcionalidades como de mantenimiento.
+#          Refactoricé las interfaces web de los MR (entre 7 y 8 motores) para
+#          consolidarlas en un único proyecto, mejorando la eficiencia de
+#          desarrollo en un 20% y garantizando la consistencia visual.
+    stack: [Python, Jinja2, PyCharm, ReactJs, SolidJs, JavaScript, HTML, CSS, Vite, Git, Jira, SCRUM]
+
+  - id: unifiedhealth
+    title: Desarrollador Web Back-End
+    company: UnifiedHealth - CareFree
+    sector: Seguros Médicos
+    start: "2019"
+    end: "2022"
+    bullets:
+      - id: servicio-facebook
+        text: >-
+          Diseñé e implementé con Flask y SQLAlchemy un servicio web
+          integrado con Facebook, que incrementó en aproximadamente un 10%
+          los clientes potenciales de la empresa.
+      - id: pruebas
+        text: >-
+          Implementé con Pytest más del 70% de las pruebas unitarias del
+          código heredado, mejorando la estabilidad y reduciendo los errores
+          en un 30%.
+      - id: mantenimiento
+        text: >-
+          Colaboré en el mantenimiento e implementación de nuevas
+          funcionalidades del sistema de gestión de clientes desarrollado por
+          la propia empresa.
+    stack: [Python, Django Rest Framework, Flask, SQLAlchemy, PostgreSQL, Pytest, Git, PyCharm]
+
+  - id: citi
+    title: Ingeniero de Software
+    company: CITI - CUJAE
+    sector: Seguridad Tecnológica
+    start: "2014"
+    end: "2019"
+    bullets:
+      - id: ui-proteccion
+        text: >-
+          Desarrollo y mantenimiento de interfaces de usuario (UI) para
+          software de protección de información sensible, garantizando la
+          usabilidad y confiabilidad de los productos finales.
+      - id: ui-usb
+        text: >-
+          Diseñé e implementé una interfaz de usuario para gestionar la
+          visibilidad de particiones cifradas a nivel de firmware en
+          dispositivos de almacenamiento USB.
+      - id: system-tray
+        text: >-
+          Desarrollé una interfaz de usuario integrada en el área de
+          notificaciones de Windows (System Tray), que utilizaba colas de
+          mensajes para interactuar con un sistema centralizado de control de
+          impresiones, permitiendo a los usuarios monitorear el estado de sus
+          trabajos de impresión.
+      - id: firma-digital
+        text: >-
+          Implementé un software especializado para la firma digital de
+          archivos ejecutables (.exe), asegurando la autenticidad y la
+          integridad de los mismos.
+    stack: [C/C++, Qt, QtCreator, ZeroMQ, Python]
+
+education:
+  - degree: Ingeniería de Software
+    institution: Universidad de las Ciencias Informáticas
+    start: "2009"
+    end: "2014"
+
+# Catálogo de tecnologías conocidas. Cada perfil decide el orden y cuáles mostrar.
+technologies:
+  - Python
+  - Django Rest Framework
+  - Flask
+  - Jinja2
+  - SQLAlchemy
+  - PostgreSQL
+  - Pytest
+  - Linux
+  - ZeroMQ
+  - ReactJs
+  - SolidJs
+  - JavaScript
+  - HTML
+  - CSS
+  - MUI
+  - Ant Design
+  - Vite
+  - C/C++
+  - Qt
+  - QtCreator
+  - Git
+  - Jira
+  - PyCharm
+  - SCRUM
+
+soft_skills:
+  - Adaptabilidad al cambio
+  - Aprendizaje continuo
+  - Cooperación y trabajo en equipo
+  - Autonomía en el aprendizaje
+  - Sentido de la responsabilidad

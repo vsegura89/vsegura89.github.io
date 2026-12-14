@@ -1,0 +1,45 @@
+# Perfil para ofertas de Desarrollador Backend Python.
+# Para una oferta nueva: copiar este archivo, cambiar el nombre y ajustar.
+
+headline: Ingeniero de Software | Desarrollador Backend Python
+
+summary: >-
+  Ingeniero de Software con más de 8 años de experiencia, enfocado en desarrollo
+  backend con Python (Django REST Framework, Flask, SQLAlchemy y PostgreSQL).
+  Experiencia en servicios web, integración con APIs de terceros, pruebas
+  unitarias con Pytest y procesos de extracción y transformación de datos.
+  Conocimientos de front-end con ReactJs y SolidJs y de aplicaciones de
+  escritorio con C++/Qt.
+
+# Orden de los puestos y logros que se muestran (ids de data/master.yaml).
+experience:
+  - id: datamart
+    bullets: [etl, ui-mr, refactor-mr]
+  - id: unifiedhealth
+    bullets: [servicio-facebook, pruebas, mantenimiento]
+  - id: citi
+    bullets: [system-tray, firma-digital]
+
+# Palabras clave de la sección Tecnologías, en el orden en que se muestran.
+technologies:
+  - Python
+  - Django Rest Framework
+  - Flask
+  - Jinja2
+  - SQLAlchemy
+  - PostgreSQL
+  - Pytest
+  - Linux
+  - ZeroMQ
+  - Git
+  - Jira
+  - SCRUM
+  - ReactJs
+  - SolidJs
+  - JavaScript
+  - HTML
+  - CSS
+  - C/C++
+  - Qt
+
+include_soft_skills: false

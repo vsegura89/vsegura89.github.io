@@ -1,1 +1,5 @@
 .idea
+.venv
+__pycache__
+# Salida generada por build.py (HTML y PDF de cada perfil)
+dist

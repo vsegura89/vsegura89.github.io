@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum de {{ person.name }}, {{ headline }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="{{ assets }}styles.css">
+    <title>{{ person.name }} - {{ headline }}</title>
+</head>
+<body>
+<header>
+    <div class="header-info">
+        <h1>{{ person.name }}</h1>
+        <p class="headline">{{ headline }}</p>
+        <ul class="contact">
+            <li>{{ person.country }}</li>
+            <li>{{ person.phone }}</li>
+            <li>{{ person.email }}</li>
+            <li>{{ person.linkedin }}</li>
+        </ul>
+    </div>
+    <img class="photo" src="{{ assets }}img.png" alt="Foto de perfil de {{ person.name }}">
+</header>
+
+<main>
+    <section>
+        <h2>Perfil</h2>
+        <p>{{ summary }}</p>
+    </section>
+
+    <section>
+        <h2>Experiencia Laboral</h2>
+{% for job in experience %}
+        <article>
+            <h3>{{ job.title }} <span class="job-meta">| {{ job.company }} ({{ job.sector }}) | {{ job.start }} – {{ job.end }}</span></h3>
+            <ul>
+{% for bullet in job.bullets %}
+                <li>{{ bullet }}</li>
+{% endfor %}
+            </ul>
+            <p class="stack"><strong>Tecnologías:</strong> {{ job.stack | join(', ') }}</p>
+        </article>
+{% endfor %}
+    </section>
+
+    <section>
+        <h2>Tecnologías</h2>
+        <p>{{ technologies | join(', ') }}</p>
+    </section>
+
+    <section>
+        <h2>Formación</h2>
+{% for edu in education %}
+        <article>
+            <h3>{{ edu.degree }} <span class="job-meta">| {{ edu.institution }} | {{ edu.start }} – {{ edu.end }}</span></h3>
+        </article>
+{% endfor %}
+    </section>
+{% if soft_skills %}
+
+    <section>
+        <h2>Aptitudes</h2>
+        <p>{{ soft_skills | join(', ') }}</p>
+    </section>
+{% endif %}
+</main>
+</body>
+</html>
